@@ -17,10 +17,10 @@
 </p>
 
 <p>
-  <img width="1080" height="4122" alt="发现" src="https://github.com/user-attachments/assets/d67d9eb5-a6cd-4683-81d2-aaa1e6623951" />
-  <img width="1080" height="5366" alt="配色" src="https://github.com/user-attachments/assets/1b120f60-7f8c-47a6-bad1-6567e9b9b586" />
-  <img width="1080" height="3486" alt="色卡" src="https://github.com/user-attachments/assets/34984104-bbbc-45a7-8f7c-cd81fae32aed" />
-  <img width="1080" height="5598" alt="我的" src="https://github.com/user-attachments/assets/07280493-2058-4c87-8b5d-d76db2a6b30e" />
+<img src="docs/screenshots/promo-01.png" width="23%" alt="发现">
+<img src="docs/screenshots/promo-02.png" width="23%" alt="配色">
+<img src="docs/screenshots/promo-03.png" width="23%" alt="色卡">
+<img src="docs/screenshots/promo-04.png" width="23%" alt="我的">
 </p>
 
 <sub>发现 · 配色 · 色卡 · 我的</sub>
