@@ -70,7 +70,7 @@
 
 ## 下载安装
 
-到 [Releases](https://github.com/interestingfrankking/guanshe/releases) 下载最新的 安装包 装上即可，Android 6.0 及以上都支持。
+到 [Releases](https://github.com/interestingfrankking/shise/releases) 下载最新的 安装包 装上即可，Android 6.0 及以上都支持。
 
 第一次安装系统会提示「未知来源应用」，允许这一次就好。App 从头到尾不联网，装完就不会再产生任何流量。
 
@@ -96,7 +96,7 @@ app/src/main/
 
 ## 反馈
 
-发现色值有误、想要某个新的色卡来源，或者觉得界面哪里别扭，都欢迎开 [Issue](https://github.com/interestingfrankking/guanshe/issues) 或直接提 PR。这个项目没有服务器也没有账号体系，改一行代码、换一个图标、加一组颜色，都可以单独成一次提交。
+发现色值有误、想要某个新的色卡来源，或者觉得界面哪里别扭，都欢迎开 [Issue](https://github.com/interestingfrankking/shise/issues) 或直接提 PR。这个项目没有服务器也没有账号体系，改一行代码、换一个图标、加一组颜色，都可以单独成一次提交。
 
 ## 数据与商标
 
