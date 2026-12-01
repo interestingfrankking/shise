@@ -2,7 +2,7 @@
 
 <img src="docs/screenshots/icon.png" width="92" alt="识色">
 
-<h1>识色 · ShiShe</h1>
+<h1>识色 · ShiSe</h1>
 
 <p><b>中文里那些好听的颜色名字，本来就该看得见。</b></p>
 
