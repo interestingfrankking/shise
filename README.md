@@ -63,7 +63,7 @@
 
 ## 下载安装
 
-到 [Releases](https://github.com/interestingfrankking/shise/releases) 下载最新的 安装包 装上即可，Android 6.0 及以上都支持。
+最新版本 **3.17.0**：[直接下载 shise-3.17.0.apk](https://github.com/interestingfrankking/shise/releases/download/v3.17.0/shise-3.17.0.apk)（也可以到 [Releases](https://github.com/interestingfrankking/shise/releases) 看全部版本），Android 6.0 及以上都支持。
 
 第一次安装系统会提示「未知来源应用」，允许这一次就好。App 从头到尾不联网，装完就不会再产生任何流量。
 
